@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Cafe Mukbang in Amravati — comforting food, authentic flavours and a cosy place to unwind. Explore our menu and plan your visit." />
+  <meta name="theme-color" content="#174f3d" />
+  <title>Cafe Mukbang | A little taste of comfort</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="announcement">A cosy corner in Amravati · Open daily, 10 AM – 12 AM</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Cafe Mukbang home">
+      <img src="assets/logo.jpeg" alt="Cafe Mukbang logo" />
+    </a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#story">Our story</a><a href="#menu">Menu</a><a href="#gallery">The space</a><a href="#visit">Find us</a>
+      <a class="nav-cta" href="tel:+918080678370">Call the café</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">GOOD FOOD. GOOD MOOD.</p>
+        <h1>A little taste<br><em>of comfort.</em></h1>
+        <p class="hero-text">From familiar favourites to flavours worth coming back for — find your table at Cafe Mukbang.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#menu">Explore the menu <span>↗</span></a><a class="text-link" href="#visit">Plan your visit</a></div>
+        <div class="hero-note"><span class="note-line"></span><span>Made for cravings, conversations<br>and the in-between moments.</span></div>
+      </div>
+      <div class="hero-image-wrap"><img class="hero-image" src="assets/hero.jpeg" alt="A freshly served pasta dish with garlic bread at Cafe Mukbang" /><div class="image-caption">A little something<br>made with love.</div></div>
+      <span class="hero-leaf" aria-hidden="true">✳</span>
+    </section>
+
+    <section class="intro-strip"><p>NOT JUST A CAFÉ — <span>A PLACE TO PAUSE.</span></p><p>AMRAVATI, MAHARASHTRA</p></section>
+
+    <section class="story section" id="story">
+      <div class="section-kicker">01 / THE STORY</div>
+      <div class="story-layout">
+        <div><h2>From a home kitchen<br>to <em>your favourite table.</em></h2></div>
+        <div class="story-copy"><p>Every café has a beginning. Cafe Mukbang's began in a home kitchen, with a small cloud-kitchen venture and the courage to build something of its own.</p><p>Our founder took a leap of faith, invested her savings and brought Cafe Mukbang to life. Two years on, that little beginning has grown into a welcoming café in Amravati.</p><p>We believe good food is about more than what is on the plate. It is about originality, authentic taste and making room for people to come together, unwind and enjoy.</p><p class="signature">From our kitchen to your table.</p></div>
+      </div>
+    </section>
+
+    <section class="menu-section section" id="menu">
+      <div class="section-heading"><div><div class="section-kicker">02 / SOMETHING FOR EVERY CRAVING</div><h2>Take a look at<br><em>the menu.</em></h2></div><p>Comforting classics, satisfying bites<br>and a few Cafe Mukbang favourites.</p></div>
+      <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+        <button class="tab active" data-category="all" role="tab" aria-selected="true">All</button><button class="tab" data-category="maggie" role="tab">Maggi & pasta</button><button class="tab" data-category="mains" role="tab">Mains & bites</button><button class="tab" data-category="drinks" role="tab">Drinks</button>
+      </div>
+      <div class="menu-grid" id="menuGrid">
+        <article class="menu-card" data-group="maggie"><div><span class="menu-type">MAGGI</span><h3>Veg Masala Maggi</h3><p>A familiar favourite, full of flavour.</p></div><b>₹99</b></article>
+        <article class="menu-card" data-group="maggie"><div><span class="menu-type">MAGGI</span><h3>Hot & Spicy Maggi</h3><p>For a little extra kick.</p></div><b>₹129</b></article>
+        <article class="menu-card" data-group="maggie"><div><span class="menu-type">MAGGI</span><h3>White Sauce Maggi</h3><p>Creamy, cosy comfort.</p></div><b>₹149</b></article>
+        <article class="menu-card" data-group="maggie"><div><span class="menu-type">MAGGI</span><h3>Spicy Korean Maggi</h3><p>A bold, spicy twist.</p></div><b>₹159</b></article>
+        <article class="menu-card" data-group="maggie"><div><span class="menu-type">PASTA</span><h3>Arrabbiata Pasta</h3><p>A tomato-forward classic.</p></div><b>₹219</b></article>
+        <article class="menu-card" data-group="maggie"><div><span class="menu-type">PASTA</span><h3>Alfredo Pasta</h3><p>Rich and creamy.</p></div><b>₹239</b></article>
+        <article class="menu-card" data-group="maggie"><div><span class="menu-type">PASTA</span><h3>Pink Sauce Pasta</h3><p>The best of both worlds.</p></div><b>₹249</b></article>
+        <article class="menu-card" data-group="maggie"><div><span class="menu-type">PASTA</span><h3>Makhani Pasta</h3><p>A comforting desi-inspired favourite.</p></div><b>₹259</b></article>
+        <article class="menu-card" data-group="mains"><div><span class="menu-type">SANDWICH</span><h3>Cheese Corn Sandwich</h3><p>A warm, cheesy bite.</p></div><b>₹139</b></article>
+        <article class="menu-card" data-group="mains"><div><span class="menu-type">SANDWICH</span><h3>Paneer Tikka Sandwich</h3><p>A flavour-packed favourite.</p></div><b>₹169</b></article>
+        <article class="menu-card" data-group="mains"><div><span class="menu-type">WRAP</span><h3>Veg Wrap</h3><p>Easy, fresh and satisfying.</p></div><b>₹129</b></article>
+        <article class="menu-card" data-group="mains"><div><span class="menu-type">WRAP</span><h3>Kurkure Paneer Wrap</h3><p>Crunch with every bite.</p></div><b>₹169</b></article>
+        <article class="menu-card" data-group="mains"><div><span class="menu-type">BURGER</span><h3>American Cheese Burger</h3><p>A classic café-style bite.</p></div><b>₹169</b></article>
+        <article class="menu-card" data-group="mains"><div><span class="menu-type">FRIES</span><h3>Peri Peri Fries</h3><p>Seasoned, crisp and moreish.</p></div><b>₹129</b></article>
+        <article class="menu-card" data-group="mains"><div><span class="menu-type">NOODLES</span><h3>Hakka Noodles</h3><p>A street-food classic.</p></div><b>₹149</b></article>
+        <article class="menu-card" data-group="mains"><div><span class="menu-type">RICE</span><h3>Schezwan Rice</h3><p>Spicy, savoury comfort.</p></div><b>₹159</b></article>
+        <article class="menu-card" data-group="drinks"><div><span class="menu-type">HOT BEVERAGE</span><h3>Classic Hot Coffee</h3><p>A warm cup, any time of day.</p></div><b>₹69</b></article>
+        <article class="menu-card" data-group="drinks"><div><span class="menu-type">HOT BEVERAGE</span><h3>Hot Chocolate</h3><p>Chocolate comfort in a cup.</p></div><b>₹79</b></article>
+        <article class="menu-card" data-group="drinks"><div><span class="menu-type">COLD DRINK</span><h3>Cold Coffee</h3><p>Chilled and refreshing.</p></div><b>₹129</b></article>
+        <article class="menu-card" data-group="drinks"><div><span class="menu-type">SHAKE</span><h3>Oreo Shake</h3><p>A creamy classic.</p></div><b>₹159</b></article>
+        <article class="menu-card" data-group="drinks"><div><span class="menu-type">SHAKE</span><h3>Nutella Shake</h3><p>For the chocolate lovers.</p></div><b>₹189</b></article>
+      </div>
+      <div class="menu-footnote"><span>More to discover</span><p>Explore pizzas, Chinese bowls, nachos, loaded fries, desserts and more at the café. Menu and prices may change; please confirm with the team.</p><a href="tel:+918080678370">Ask about the menu ↗</a></div>
+      <div class="menu-photo-row"><img src="assets/menu-sandwich-beverages.jpeg" alt="Cafe Mukbang printed menu showing sandwiches, wraps, beverages and more"><img src="assets/menu-maggi-pasta.jpeg" alt="Cafe Mukbang printed menu showing Maggi, pasta, noodles, rice and more"></div>
+    </section>
+
+    <section class="quote-band"><p>“The best moments are often<br>shared <em>over something delicious.</em>”</p><span>— THE MUKBANG WAY</span></section>
+
+    <section class="gallery section" id="gallery">
+      <div class="section-heading"><div><div class="section-kicker">03 / A LOOK INSIDE</div><h2>Come as you are.<br><em>Stay a little.</em></h2></div><p>A cosy corner for catch-ups,<br>comfort food and little celebrations.</p></div>
+      <div class="gallery-grid"><div class="gallery-main"><img src="assets/instagram-grid.jpeg" alt="A glimpse of Cafe Mukbang's food, interiors and seasonal moments"></div><div class="gallery-side"><div class="gallery-card"><span>THE PLACE</span><p>Good company.<br>Cosy corners.</p></div><div class="gallery-card gallery-card-light"><span>THE FEELING</span><p>Make room for<br>another bite.</p></div></div></div>
+      <a class="instagram-link" href="https://www.instagram.com/cafe_mukbang/" target="_blank" rel="noopener">Follow along on Instagram <span>↗</span></a>
+    </section>
+
+    <section class="visit-section" id="visit">
+      <div class="visit-left"><div class="section-kicker">04 / YOUR TABLE IS WAITING</div><h2>Find your way<br><em>to Mukbang.</em></h2><p>Drop by for a meal, meet a friend or simply follow a craving. We'd love to have you.</p><div class="visit-actions"><a class="button button-light" href="https://www.google.com/maps/search/?api=1&query=Cafe+Mukbang%2C+Lane+No+1%2C+Mangilal+Plot%2C+Camp+Road%2C+Amravati" target="_blank" rel="noopener">Get directions ↗</a><a class="phone-link" href="tel:+918080678370">+91 80806 78370</a></div></div>
+      <div class="visit-details"><div class="detail-block"><span>FIND US</span><p>Lane No. 1, Mangilal Plot,<br>Camp Road, Amravati,<br>Maharashtra, India.</p></div><div class="detail-block"><span>OPENING HOURS</span><p>Every day<br><strong>10:00 AM – 12:00 AM</strong></p></div><div class="detail-block"><span>SAY HELLO</span><p><a href="tel:+918080678370">8080678370</a><br><a href="https://www.instagram.com/cafe_mukbang/" target="_blank" rel="noopener">@cafe_mukbang ↗</a></p></div><div class="map-card"><div class="map-pin">⌖</div><span>AMRAVATI · MAHARASHTRA</span></div></div>
+    </section>
+  </main>
+  <footer><a href="#home" class="footer-brand">CAFE <strong>MUKBANG</strong></a><p>Good food. Good mood. See you soon.</p><span>© <span id="year"></span> Cafe Mukbang</span></footer>
+  <a class="floating-call" href="tel:+918080678370" aria-label="Call Cafe Mukbang">☎</a>
+  <script src="script.js"></script>
+</body>
+</html>
